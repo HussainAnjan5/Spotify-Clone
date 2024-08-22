@@ -4,8 +4,8 @@
   "description": "Spotify",
   "main": "server.js",
   "scripts": {
-    "dev": "NODE_ENV=development nodemon server.js",
-    "start": "nodemon server.js"
+    "dev": "node init && NODE_ENV=development nodemon server.js",
+    "start": "node init && nodemon server.js"
   },
   "keywords": [
     "mern"
